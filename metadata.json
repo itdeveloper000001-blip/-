@@ -1,0 +1,5 @@
+{
+  "name": "Local Experience",
+  "description": "Discover and book authentic local experiences in Kyrgyzstan. Support local families and guides directly.",
+  "requestFramePermissions": ["geolocation"]
+}

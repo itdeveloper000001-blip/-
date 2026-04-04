@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #006d37;
+  --color-primary-container: #2ecc71;
+  --color-secondary: #006b58;
+  --color-secondary-container: #6cf7d4;
+  --color-tertiary: #b4271d;
+  --color-tertiary-container: #ff9687;
+  --color-surface: #f8fafa;
+  --color-surface-container-low: #f2f4f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #3d4a3e;
+  --color-outline-variant: #bbcbbb;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-surface font-body text-on-surface antialiased;
+  }
+}
+
+@layer components {
+  .glass-header {
+    @apply backdrop-blur-xl bg-surface/85;
+  }
+  
+  .cta-gradient {
+    background: linear-gradient(135deg, #006d37 0%, #2ecc71 100%);
+  }
+
+  .editorial-shadow {
+    box-shadow: 0 40px 80px -20px rgba(25, 28, 29, 0.05);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
